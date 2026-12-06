@@ -1,0 +1,251 @@
+{
+ "version": "1.0",
+ "fingerprint": "073bb9c10964",
+ "config": {
+  "mods": [
+   "thermal",
+   "EM",
+   "mechanical",
+   "optical",
+   "power",
+   "radiation"
+  ],
+  "events": {
+   "thermal shock": [
+    [
+     0.95,
+     0.02,
+     0.2,
+     0.05,
+     0.1,
+     0.0
+    ],
+    0.5
+   ],
+   "EMI burst": [
+    [
+     0.05,
+     0.95,
+     0.05,
+     0.05,
+     0.6,
+     0.02
+    ],
+    1.0
+   ],
+   "vibration/shock": [
+    [
+     0.02,
+     0.05,
+     0.95,
+     0.2,
+     0.05,
+     0.0
+    ],
+    2.0
+   ],
+   "light/laser": [
+    [
+     0.3,
+     0.02,
+     0.0,
+     0.95,
+     0.05,
+     0.02
+    ],
+    0.2
+   ],
+   "power glitch": [
+    [
+     0.02,
+     0.3,
+     0.0,
+     0.05,
+     0.95,
+     0.0
+    ],
+    3.0
+   ],
+   "radiation burst": [
+    [
+     0.0,
+     0.3,
+     0.0,
+     0.2,
+     0.3,
+     0.9
+    ],
+    0.05
+   ]
+  },
+  "extraction": {
+   "decap / drill": [
+    0.8,
+    0.5,
+    0.95,
+    0.9,
+    0.4,
+    0.0
+   ],
+   "laser fault probing": [
+    0.4,
+    0.3,
+    0.1,
+    0.95,
+    0.3,
+    0.0
+   ],
+   "contactless EM read": [
+    0.05,
+    0.9,
+    0.05,
+    0.05,
+    0.5,
+    0.0
+   ],
+   "micro-probe via hole": [
+    0.3,
+    0.4,
+    0.9,
+    0.7,
+    0.5,
+    0.0
+   ]
+  },
+  "suites": {
+   "5 mechanical, 3-of-5 (homogeneous)": [
+    [
+     "mechanical",
+     "mechanical",
+     "mechanical",
+     "mechanical",
+     "mechanical"
+    ],
+    3
+   ],
+   "5 diverse, 2-of-5": [
+    [
+     "thermal",
+     "EM",
+     "mechanical",
+     "optical",
+     "power"
+    ],
+    2
+   ],
+   "5 diverse, 3-of-5": [
+    [
+     "thermal",
+     "EM",
+     "mechanical",
+     "optical",
+     "power"
+    ],
+    3
+   ],
+   "6 diverse, 3-of-6": [
+    [
+     "thermal",
+     "EM",
+     "mechanical",
+     "optical",
+     "power",
+     "radiation"
+    ],
+    3
+   ],
+   "6 diverse, 4-of-6": [
+    [
+     "thermal",
+     "EM",
+     "mechanical",
+     "optical",
+     "power",
+     "radiation"
+    ],
+    4
+   ]
+  },
+  "p_sens": 0.95,
+  "eps": 0.001,
+  "f1_per_year": 2.0,
+  "coincidence_h": 1.0,
+  "attacker_modalities": [
+   1,
+   2,
+   3
+  ]
+ },
+ "results": {
+  "5 mechanical, 3-of-5 (homogeneous)": {
+   "false_trips_per_year": 2.0476269331932375,
+   "detect": {
+    "decap / drill": 0.9488997817492504,
+    "laser fault probing": 0.09988419648650541,
+    "contactless EM read": 0.04994210323575571,
+    "micro-probe via hole": 0.8989576884985008
+   },
+   "dos_by_modalities": [
+    0.9488997817492504,
+    0.9588882003994004,
+    0.9608858841294303
+   ]
+  },
+  "5 diverse, 2-of-5": {
+   "false_trips_per_year": 2.2205624790571648,
+   "detect": {
+    "decap / drill": 0.9770591772304854,
+    "laser fault probing": 0.6719382999542179,
+    "contactless EM read": 0.47873725365340586,
+    "micro-probe via hole": 0.8783393254606207
+   },
+   "dos_by_modalities": [
+    0.5764649789661015,
+    0.9466870956824667,
+    0.9933670991954251
+   ]
+  },
+  "5 diverse, 3-of-5": {
+   "false_trips_per_year": 0.19508546090487747,
+   "detect": {
+    "decap / drill": 0.8327673007432442,
+    "laser fault probing": 0.25751589688852666,
+    "contactless EM read": 0.05981679021853714,
+    "micro-probe via hole": 0.5626453283754228
+   },
+   "dos_by_modalities": [
+    0.074287290774414,
+    0.6371320873390612,
+    0.9213074794636249
+   ]
+  },
+  "6 diverse, 3-of-6": {
+   "false_trips_per_year": 0.21389343826635243,
+   "detect": {
+    "decap / drill": 0.8329115926197315,
+    "laser fault probing": 0.2579303192915924,
+    "contactless EM read": 0.06023571068197201,
+    "micro-probe via hole": 0.562961022372508
+   },
+   "dos_by_modalities": [
+    0.13941792841454206,
+    0.6559382338753709,
+    0.9365487240401226
+   ]
+  },
+  "6 diverse, 4-of-6": {
+   "false_trips_per_year": 0.008871976420726372,
+   "detect": {
+    "decap / drill": 0.4594191059822,
+    "laser fault probing": 0.046362188419622134,
+    "contactless EM read": 0.002886707146603345,
+    "micro-probe via hole": 0.20341464331947984
+   },
+   "dos_by_modalities": [
+    0.013568203290163222,
+    0.23702037216004337,
+    0.6799049022864846
+   ]
+  }
+ }
+}

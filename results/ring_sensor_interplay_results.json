@@ -1,0 +1,106 @@
+{
+ "version": "1.0",
+ "fingerprint": "805a197050ec",
+ "config": {
+  "E_hours": [
+   24,
+   72
+  ],
+  "t_use_h": 0.25,
+  "D_owner_h": 4.0,
+  "p_c": 0.1,
+  "N_b": 100,
+  "seed_bits": [
+   128,
+   256
+  ],
+  "leak_bits_per_s": [
+   0.01,
+   0.1,
+   1.0,
+   10.0
+  ],
+  "suite": "5 diverse, 3-of-5",
+  "quarantine_detect": 0.85,
+  "masking_factor": 100,
+  "target": 0.01,
+  "common_mode_fp": "073bb9c10964"
+ },
+ "results": {
+  "direct_decap / drill": {
+   "sensors": 0.15546411781331887,
+   "ring": 2.46922071119829e-05,
+   "both": 4.12934444598995e-06
+  },
+  "direct_laser fault probing": {
+   "sensors": 0.6902336480464087,
+   "ring": 2.46922071119829e-05,
+   "both": 1.8333571251429995e-05
+  },
+  "direct_micro-probe via hole": {
+   "sensors": 0.40657693440239034,
+   "ring": 2.46922071119829e-05,
+   "both": 1.0799252133109033e-05
+  },
+  "side_L128_leak0.01": {
+   "sensors only": 0.30552743559759127,
+   "+ quarantine": 0.045829115339638696,
+   "+ quarantine + masking": 0.0
+  },
+  "side_L128_leak0.1": {
+   "sensors only": 0.7877104856337822,
+   "+ quarantine": 0.11815657284506732,
+   "+ quarantine + masking": 0.0
+  },
+  "side_L128_leak1.0": {
+   "sensors only": 0.8649886398964776,
+   "+ quarantine": 0.12974829598447163,
+   "+ quarantine + masking": 0.045829115339638696
+  },
+  "side_L128_leak10.0": {
+   "sensors only": 0.8731128834826709,
+   "+ quarantine": 0.13096693252240066,
+   "+ quarantine + masking": 0.11815657284506732
+  },
+  "side_L256_leak0.01": {
+   "sensors only": 0.10349111999027019,
+   "+ quarantine": 0.015523667998540533,
+   "+ quarantine + masking": 0.0
+  },
+  "side_L256_leak0.1": {
+   "sensors only": 0.7097599125604557,
+   "+ quarantine": 0.10646398688406836,
+   "+ quarantine + masking": 0.0
+  },
+  "side_L256_leak1.0": {
+   "sensors only": 0.8560485049202755,
+   "+ quarantine": 0.12840727573804134,
+   "+ quarantine + masking": 0.015523667998540533
+  },
+  "side_L256_leak10.0": {
+   "sensors only": 0.8722065129191756,
+   "+ quarantine": 0.13083097693787638,
+   "+ quarantine + masking": 0.10646398688406836
+  },
+  "maxleak_L128_E24": {
+   "sensors only": 0.0024992120178769363,
+   "+ quarantine": 0.004174610668489683,
+   "+ quarantine + masking": 0.41746106684896833
+  },
+  "maxleak_L128_E72": {
+   "sensors only": 0.002111366137436747,
+   "+ quarantine": 0.0036511731037993087,
+   "+ quarantine + masking": 0.3651173103799309
+  },
+  "maxleak_L256_E24": {
+   "sensors only": 0.0049984240357538725,
+   "+ quarantine": 0.008349221336979367,
+   "+ quarantine + masking": 0.8349221336979367
+  },
+  "maxleak_L256_E72": {
+   "sensors only": 0.004222732274873494,
+   "+ quarantine": 0.0073023462075986175,
+   "+ quarantine + masking": 0.7302346207598618
+  }
+ }
+}

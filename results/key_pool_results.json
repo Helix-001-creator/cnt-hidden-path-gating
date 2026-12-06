@@ -1,0 +1,246 @@
+{
+ "version": "1.0",
+ "fingerprint": "709ba7481098",
+ "config": {
+  "batch_bits": 4096,
+  "auth_bits": 512,
+  "epoch_seed_bits": 256,
+  "tiers": [
+   "moderate",
+   "pessimistic"
+  ],
+  "epoch_s": {
+   "moderate": [
+    60,
+    300
+   ],
+   "pessimistic": [
+    3600
+   ]
+  },
+  "pool_caps": [
+   4096,
+   16384,
+   65536,
+   262144,
+   1048576
+  ],
+  "outages": {
+   "frequent short": {
+    "rate_per_day": 1.0,
+    "hours": 1.0
+   },
+   "rare long": {
+    "rate_per_day": 0.1,
+    "hours": 6.0
+   }
+  },
+  "detect_hours": {
+   "owner (4 h)": 4.0,
+   "dead-man (1 min)": 0.016666666666666666
+  },
+  "days": 365,
+  "runs": 200,
+  "base": "6b4f721f91eb",
+  "seed": 20261207
+ },
+ "results": {
+  "budget_moderate": {
+   "net_rate": 41.46228597871356,
+   "batch_s": 86.44,
+   "fastest_epoch_s": 6.174285714285714,
+   "tolerated_leak": 20.73114298935678
+  },
+  "budget_pessimistic": {
+   "net_rate": 0.15330390445881667,
+   "batch_s": 23378.4,
+   "fastest_epoch_s": 1669.8857142857144,
+   "tolerated_leak": 0.07665195222940833
+  },
+  "moderate_ep60_frequent short_cap4096": {
+   "starved": 0.03045606700788332,
+   "median": 4096.0,
+   "p5": 4096.0
+  },
+  "moderate_ep60_frequent short_cap16384": {
+   "starved": 0.013874169364816922,
+   "median": 16384.0,
+   "p5": 16384.0
+  },
+  "moderate_ep60_frequent short_cap65536": {
+   "starved": 0.0005965128972178804,
+   "median": 65536.0,
+   "p5": 65536.0
+  },
+  "moderate_ep60_frequent short_cap262144": {
+   "starved": 0.0,
+   "median": 262144.0,
+   "p5": 262144.0
+  },
+  "moderate_ep60_frequent short_cap1048576": {
+   "starved": 0.0,
+   "median": 1048576.0,
+   "p5": 1048576.0
+  },
+  "moderate_ep60_rare long_cap4096": {
+   "starved": 0.023493967638163245,
+   "median": 4096.0,
+   "p5": 4096.0
+  },
+  "moderate_ep60_rare long_cap16384": {
+   "starved": 0.01964545433016779,
+   "median": 16384.0,
+   "p5": 16384.0
+  },
+  "moderate_ep60_rare long_cap65536": {
+   "starved": 0.011767849582103375,
+   "median": 65536.0,
+   "p5": 65536.0
+  },
+  "moderate_ep60_rare long_cap262144": {
+   "starved": 0.0012817201549618364,
+   "median": 262144.0,
+   "p5": 262144.0
+  },
+  "moderate_ep60_rare long_cap1048576": {
+   "starved": 0.0,
+   "median": 1048576.0,
+   "p5": 1048576.0
+  },
+  "moderate_ep300_frequent short_cap4096": {
+   "starved": 0.010578128654537253,
+   "median": 4096.0,
+   "p5": 4096.0
+  },
+  "moderate_ep300_frequent short_cap16384": {
+   "starved": 0.00020310047385458424,
+   "median": 16384.0,
+   "p5": 16384.0
+  },
+  "moderate_ep300_frequent short_cap65536": {
+   "starved": 0.0,
+   "median": 65536.0,
+   "p5": 65536.0
+  },
+  "moderate_ep300_frequent short_cap262144": {
+   "starved": 0.0,
+   "median": 262144.0,
+   "p5": 262144.0
+  },
+  "moderate_ep300_frequent short_cap1048576": {
+   "starved": 0.0,
+   "median": 1048576.0,
+   "p5": 1048576.0
+  },
+  "moderate_ep300_rare long_cap4096": {
+   "starved": 0.019817304313200487,
+   "median": 4096.0,
+   "p5": 4096.0
+  },
+  "moderate_ep300_rare long_cap16384": {
+   "starved": 0.0098864273355189,
+   "median": 16384.0,
+   "p5": 16384.0
+  },
+  "moderate_ep300_rare long_cap65536": {
+   "starved": 0.0007084517065444487,
+   "median": 65536.0,
+   "p5": 65536.0
+  },
+  "moderate_ep300_rare long_cap262144": {
+   "starved": 0.0,
+   "median": 262144.0,
+   "p5": 262144.0
+  },
+  "moderate_ep300_rare long_cap1048576": {
+   "starved": 0.0,
+   "median": 1048576.0,
+   "p5": 1048576.0
+  },
+  "pessimistic_ep3600_frequent short_cap4096": {
+   "starved": 0.0,
+   "median": 4096.0,
+   "p5": 3982.405488047639
+  },
+  "pessimistic_ep3600_frequent short_cap16384": {
+   "starved": 0.0,
+   "median": 16384.0,
+   "p5": 16280.055212064237
+  },
+  "pessimistic_ep3600_frequent short_cap65536": {
+   "starved": 0.0,
+   "median": 65536.0,
+   "p5": 65431.36014064562
+  },
+  "pessimistic_ep3600_frequent short_cap262144": {
+   "starved": 0.0,
+   "median": 262144.0,
+   "p5": 262036.58187050873
+  },
+  "pessimistic_ep3600_frequent short_cap1048576": {
+   "starved": 0.0,
+   "median": 1048576.0,
+   "p5": 1048472.6083440788
+  },
+  "pessimistic_ep3600_rare long_cap4096": {
+   "starved": 0.001749752900785141,
+   "median": 4096.0,
+   "p5": 4096.0
+  },
+  "pessimistic_ep3600_rare long_cap16384": {
+   "starved": 0.0,
+   "median": 16384.0,
+   "p5": 16384.0
+  },
+  "pessimistic_ep3600_rare long_cap65536": {
+   "starved": 0.0,
+   "median": 65536.0,
+   "p5": 65536.0
+  },
+  "pessimistic_ep3600_rare long_cap262144": {
+   "starved": 0.0,
+   "median": 262144.0,
+   "p5": 262144.0
+  },
+  "pessimistic_ep3600_rare long_cap1048576": {
+   "starved": 0.0,
+   "median": 1048576.0,
+   "p5": 1048576.0
+  },
+  "stolen_cap4096": {
+   "covers_h": 0.26666666666666666,
+   "mean_window_h": {
+    "owner (4 h)": 0.25813521019399827,
+    "dead-man (1 min)": 0.016636185147271457
+   }
+  },
+  "stolen_cap16384": {
+   "covers_h": 1.0666666666666667,
+   "mean_window_h": {
+    "owner (4 h)": 0.9382052860512552,
+    "dead-man (1 min)": 0.01661055430749558
+   }
+  },
+  "stolen_cap65536": {
+   "covers_h": 4.266666666666667,
+   "mean_window_h": {
+    "owner (4 h)": 2.630186796138255,
+    "dead-man (1 min)": 0.016687692241528607
+   }
+  },
+  "stolen_cap262144": {
+   "covers_h": 17.066666666666666,
+   "mean_window_h": {
+    "owner (4 h)": 3.9344585176039133,
+    "dead-man (1 min)": 0.0167018499843373
+   }
+  },
+  "stolen_cap1048576": {
+   "covers_h": 68.26666666666667,
+   "mean_window_h": {
+    "owner (4 h)": 4.009964379694018,
+    "dead-man (1 min)": 0.01673544818877639
+   }
+  }
+ }
+}

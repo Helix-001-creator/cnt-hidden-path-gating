@@ -1,0 +1,173 @@
+{
+ "version": "1.0",
+ "fingerprint": "979e8ff4fd0c",
+ "config": {
+  "N": 64,
+  "M": 256,
+  "rho": 0.1,
+  "eta": 0.25,
+  "dark": 0.02,
+  "epoch_s": 60,
+  "epoch_bits": 256,
+  "batch_bits": 4096,
+  "batch_auth": 512,
+  "batch_s": 86,
+  "pool_cap": 65536,
+  "qmax": 0.098,
+  "fail_max": 10,
+  "fail_window_s": 3600,
+  "quarantine_s": 3600,
+  "refresh_s": 1800,
+  "lockdown_s": 28800,
+  "lockdown_window_s": 86400,
+  "attempt_ttl_s": 30,
+  "pending_cap": 8,
+  "min_detect": 25,
+  "auth_per_attempt_v0": 64,
+  "crash_restart_s": 60,
+  "horizon_s": 21600,
+  "genuine_every_s": 300,
+  "giant_len": 5000,
+  "seed": 20261208
+ },
+ "threshold": 19.882938760327797,
+ "results": {
+  "L0_v0": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 1.0,
+   "crashes": 0,
+   "pending_max": 1,
+   "pool_min": 64960,
+   "starved": 0.0,
+   "down": 0.0,
+   "auth_burn": 4608.0
+  },
+  "L0_v1": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 1.0,
+   "crashes": 0,
+   "pending_max": 1,
+   "pool_min": 65024,
+   "starved": 0.0,
+   "down": 0.0,
+   "auth_burn": 0.0
+  },
+  "L1_v0": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 0.027777777777777776,
+   "crashes": 0,
+   "pending_max": 432,
+   "pool_min": 55040,
+   "starved": 0.0,
+   "down": 1.0,
+   "auth_burn": 31552.0
+  },
+  "L1_v1": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 0.9583333333333334,
+   "crashes": 0,
+   "pending_max": 8,
+   "pool_min": 65024,
+   "starved": 0.0,
+   "down": 0.0,
+   "auth_burn": 0.0
+  },
+  "L2_v0": {
+   "breaches": 7,
+   "by_kind": {
+    "dup": 4,
+    "replay_dup": 3
+   },
+   "gen_avail": 0.041666666666666664,
+   "crashes": 2,
+   "pending_max": 105,
+   "pool_min": 62272,
+   "starved": 0.0,
+   "down": 1.0,
+   "auth_burn": 11264.0
+  },
+  "L2_v1": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 0.9722222222222222,
+   "crashes": 0,
+   "pending_max": 8,
+   "pool_min": 65024,
+   "starved": 0.0,
+   "down": 0.0,
+   "auth_burn": 0.0
+  },
+  "L3_v0": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 0.0,
+   "crashes": 0,
+   "pending_max": 34,
+   "pool_min": 0.0,
+   "starved": 0.1,
+   "down": 1.0,
+   "auth_burn": 23232.0
+  },
+  "L3_v1": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 0.05555555555555555,
+   "crashes": 0,
+   "pending_max": 8,
+   "pool_min": 0.0,
+   "starved": 0.14166666666666666,
+   "down": 1.0,
+   "auth_burn": 0.0
+  },
+  "L4_v0": {
+   "breaches": 23,
+   "by_kind": {
+    "hill": 23
+   },
+   "gen_avail": 0.027777777777777776,
+   "crashes": 0,
+   "pending_max": 129,
+   "pool_min": 61440,
+   "starved": 0.0,
+   "down": 1.0,
+   "auth_burn": 13632.0
+  },
+  "L4_v1": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 0.9722222222222222,
+   "crashes": 0,
+   "pending_max": 8,
+   "pool_min": 65024,
+   "starved": 0.0,
+   "down": 0.0,
+   "auth_burn": 0.0
+  },
+  "L5_v0": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 0.0,
+   "crashes": 0,
+   "pending_max": 39,
+   "pool_min": 0.0,
+   "starved": 0.2777777777777778,
+   "down": 1.0,
+   "auth_burn": 21632.0
+  },
+  "L5_v1": {
+   "breaches": 0,
+   "by_kind": {},
+   "gen_avail": 0.0,
+   "crashes": 0,
+   "pending_max": 8,
+   "pool_min": 0.0,
+   "starved": 0.2777777777777778,
+   "down": 1.0,
+   "auth_burn": 0.0
+  }
+ }
+}
